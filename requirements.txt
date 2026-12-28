@@ -1,0 +1,14 @@
+# Core Data Processing
+numpy
+pandas
+
+# Data Visualization
+matplotlib
+seaborn
+
+# Machine Learning
+scikit-learn
+
+# Jupyter Environment
+jupyter
+ipykernel
