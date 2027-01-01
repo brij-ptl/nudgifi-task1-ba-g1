@@ -1,0 +1,16 @@
+# Personal recordings
+results/own_recordings.csv
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editor files
+.vscode/
+.DS_Store
+Thumbs.db
